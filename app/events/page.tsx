@@ -330,7 +330,7 @@ export default function Events() {
       id: 'ecogency', mode: 'OFFLINE', title: 'Ecogency (Oxford Style Debate)', cost: '₹150/p | ₹300/team', deadline: 'Jan 31, 2027',
       desc: 'Words are weapons and logic is your armor. No middle ground allowed.', 
       rules: 'Teams of 2 (one speaking for, one against). Individual registrants will be randomly paired. Language chosen (Bengali, Hindi, or English) cannot be changed mid-speech.',
-      formUrl: 'https://docs.google.com/forms/d/1TwkM-_o1gYBB_bJdC1SJuqhSZeoaysdqh65fcX4C3H4/edit'
+      formUrl: 'https://forms.gle/nyAGgFNEfqC8DwwG9'
     },
 { 
       id: 'conferencia', mode: 'OFFLINE', title: 'Conferencia (MUN Committee Simulation)', cost: 'Fees Apply', deadline: 'Jan 31, 2027',

@@ -314,7 +314,7 @@ const registrationEvents = [
     subtitle: "Oxford Style Debate",
     cost: "₹150/p | ₹300/team",
     formUrl:
-      "https://docs.google.com/forms/d/1TwkM-_o1gYBB_bJdC1SJuqhSZeoaysdqh65fcX4C3H4/edit",
+      "https://forms.gle/nyAGgFNEfqC8DwwG9",
   },
   {
     id: "conferencia",
